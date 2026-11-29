@@ -24,7 +24,7 @@
 
 # デモ
 
-https://github.com/user-attachments/assets/abf7a56f-c2e7-4987-9509-1883a7b5a7df
+https://github.com/user-attachments/assets/cbe7be41-699e-4ae4-86f5-887f07b2e6a5
 
 # 構成図
 
