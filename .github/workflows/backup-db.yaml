@@ -1,9 +1,6 @@
 name: Production DB backup
 
 on:
-  schedule:
-    # UTC。準備期間は03:17 JST。本番期間は '17 * * * *' へ変更する。
-    - cron: '17 18 * * *'
   workflow_dispatch:
 
 permissions:
